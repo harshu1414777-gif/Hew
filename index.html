@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HEW | Harsh Elite Wear</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+    }
+
+    /* HEADER */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: #000;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      color: #c9a24d;
+      font-size: 28px;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #c9a24d;
+    }
+
+    /* HERO */
+    .hero {
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1521334884684-d80222895322') center/cover;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      color: #c9a24d;
+    }
+
+    .hero p {
+      margin: 15px 0;
+      font-size: 18px;
+    }
+
+    .btn {
+      padding: 12px 30px;
+      border: none;
+      background: #c9a24d;
+      color: #000;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+      font-weight: 600;
+    }
+
+    .btn:hover {
+      background: #fff;
+    }
+
+    /* SECTION */
+    section {
+      padding: 80px 60px;
+      text-align: center;
+    }
+
+    section h3 {
+      font-size: 36px;
+      margin-bottom: 40px;
+      color: #c9a24d;
+    }
+
+    /* PRODUCTS */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .product {
+      background: #111;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .product h4 {
+      margin: 15px 0 5px;
+    }
+
+    .product span {
+      color: #c9a24d;
+      font-weight: 600;
+    }
+
+    /* STORY */
+    .story {
+      background: #111;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #000;
+      padding: 30px;
+      text-align: center;
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      header {
+        padding: 20px;
+      }
+
+      .hero h2 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>HEW</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Collections</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <h2>Harsh Elite Wear</h2>
+      <p>Elite Fashion. One Man Vision.</p>
+      <button class="btn">Shop Now</button>
+    </div>
+  </div>
+
+  <!-- PRODUCTS -->
+  <section>
+    <h3>New Arrivals</h3>
+    <div class="products">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="">
+        <h4>Elite T-Shirt</h4>
+        <span>₹999</span>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1544441893-675973e31985" alt="">
+        <h4>Premium Hoodie</h4>
+        <span>₹1,999</span>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c" alt="">
+        <h4>Street Jacket</h4>
+        <span>₹2,499</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story">
+    <h3>One Man. One Vision.</h3>
+    <p>
+      HEW is built by Harsh — a one-man show driven by passion, discipline,
+      and elite-quality fashion for modern leaders.
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 HEW – Harsh Elite Wear. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
